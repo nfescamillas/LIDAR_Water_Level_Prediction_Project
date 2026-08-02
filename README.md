@@ -1,12 +1,15 @@
-  287  uv python pin 3.9
-  288  uv init
-  289  uv add scikit-learn
-  290  uv add pandas pycaret matplotlib seaborn
-  291  uv run jupyter notebook
-  292  jupyter notebook
-  293  pip list
-  294  uv pip list
 
-  297  uv run jupyter notebook
-  298  uv run python -m ipykernel install --user --name=pycaret-env --display-name "Python (pycaret-env)"
-  299  uv run jupyter notebook
+uv python list
+uv python pin 3.9
+uv init
+uv pip list
+uv add pycaret 
+uv add scikit-learn
+uv add matplotlib seaborn
+uv run python -m ipykernel install --user --name=pycaret-env --display-name "Python (pycaret-env)"
+uv run jupyter notebook
+uv add fastapi uvicorn 
+uv add --dev requests
+uv run uvicorn predict:app --host 0.0.0.0 --port 9696 --reload
+
+
