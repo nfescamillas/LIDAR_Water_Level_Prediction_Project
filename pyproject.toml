@@ -1,7 +1,7 @@
 [project]
 name = "lidar-water-level-prediction-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "Water Level Prediction"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [

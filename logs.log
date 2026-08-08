@@ -21354,3 +21354,18 @@ AttributeError: 'RidgeClassifier' object has no attribute 'predict_proba'
 2026-08-02 18:34:43,784:WARNING:/home/nfescamillas/LIDAR Water Level Prediction Project/.venv/lib/python3.9/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
   warnings.warn(
 
+2026-08-08 20:13:22,356:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-08 20:13:22,356:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-08 20:13:22,356:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-08 20:13:22,356:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-08 20:13:22,786:WARNING:
+'prophet' is a soft dependency and not included in the pycaret installation. Please run: `pip install prophet` to install.
+2026-08-08 20:13:23,409:INFO:Initializing load_model()
+2026-08-08 20:13:23,409:INFO:load_model(model_name=model, platform=None, authentication=None, verbose=True)
+2026-08-08 20:13:23,456:WARNING:/home/nfescamillas/LIDAR Water Level Prediction Project/.venv/lib/python3.9/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
